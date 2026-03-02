@@ -39,7 +39,8 @@ dependencies:
   dio: ^5.9.2
   shared_preferences: ^2.5.4
   get_it: ^9.2.1
-  flutter_localization: ^0.3.3
+  flutter_localizations:
+    sdk: flutter
 
 dev_dependencies:
   flutter_test:
