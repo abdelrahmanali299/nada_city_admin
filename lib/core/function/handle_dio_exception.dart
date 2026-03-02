@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:reelstate/core/errors/exception.dart';
+import 'package:nada_city_admin/core/errors/exception.dart';
 
 handleDioException(DioException e) {
   switch (e.type) {
