@@ -9,7 +9,7 @@ class CloudinaryService {
   Future<List<String>> uploadFiles(
     List<File> files, {
     String? folder,
-    String resourceType = "image", // image | video | raw
+    String resourceType = "image",
   }) async {
     try {
       print('uplooooaddd');
