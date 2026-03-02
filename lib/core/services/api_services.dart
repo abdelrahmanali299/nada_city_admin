@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:reelstate/core/services/function/handle_dio_exception.dart';
+import 'package:nada_city_admin/core/function/handle_dio_exception.dart';
 
 class ApiServices {
   static late Dio dio;

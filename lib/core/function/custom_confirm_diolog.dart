@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:reelstate/core/utils/app_text_styles.dart';
-import 'package:reelstate/features/auth/presentation/view/sign_in_view.dart';
+import 'package:nada_city_admin/core/utils/app_text_styles.dart';
 
 void showConfirmationDialog({
   required BuildContext context,
