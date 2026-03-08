@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "822468016493",
+    "project_id": "nadacity-f34e9",
+    "storage_bucket": "nadacity-f34e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822468016493:android:0e4b9bf90880ea15b2c264",
+        "android_client_info": {
+          "package_name": "com.example.nada_city_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLgnPjiGBnxL3ZZHHzZ3z7HbLAJr_IO2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822468016493:android:2214d8cefb41a0bbb2c264",
+        "android_client_info": {
+          "package_name": "com.example.reelstate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLgnPjiGBnxL3ZZHHzZ3z7HbLAJr_IO2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
